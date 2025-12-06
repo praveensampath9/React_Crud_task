@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "Praveen",
+      "email": "praveensampath728@gmail.com",
+      "phone": "6300564451",
+      "website": "amazon.com",
+      "address": {
+        "street": "Vada Street",
+        "suite": "Kancharapalem",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "Virtusa"
+      }
+    },
+    {
+      "id": 2,
+      "username": "Naveen",
+      "email": "naveen@gmail.com",
+      "phone": "9494559531",
+      "website": "flipkart.in",
+      "address": {
+        "street": "Vada Street",
+        "suite": "Kancharapalem",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "google"
+      }
+    },
+    {
+      "id": 3,
+      "username": "Guna",
+      "email": "gunavardhan@gmail.com",
+      "phone": "9898934202",
+      "website": "pkoffical.in",
+      "address": {
+        "street": "ranga street",
+        "suite": "seetammadhara",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "TCS"
+      }
+    },
+    {
+      "id": 4,
+      "username": "Charan",
+      "email": "charan123@gmail.com",
+      "phone": "9988776655",
+      "website": "kesar.in",
+      "address": {
+        "street": "mvp",
+        "suite": "Venkojipalem",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "Microsoft"
+      }
+    },
+    {
+      "id": 5,
+      "username": "Mohith Rajive sai",
+      "email": "mohithdippa@gmail.com",
+      "phone": "8519833566",
+      "website": "bhaaiofficial.com",
+      "address": {
+        "street": "Reddy Street",
+        "suite": "Kancharapalem",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "foodex"
+      }
+    },
+    {
+      "id": 6,
+      "username": "Sai charan",
+      "email": "saicharanmaidi@gmail.com",
+      "phone": "8340868862",
+      "website": "indianthali.com",
+      "address": {
+        "street": "Kapparada",
+        "suite": "Urvasi junction",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "infosys"
+      }
+    },
+    {
+      "id": 7,
+      "username": "Nishek",
+      "email": "nishekbihar@gmail.com",
+      "phone": "9128374655",
+      "website": "blinkit.in",
+      "address": {
+        "street": "hb colony",
+        "suite": "seetammadhara",
+        "city": "Visakhapatnam",
+        "zipcode": "530008"
+      },
+      "company": {
+        "name": "tiger analytics"
+      }
+    },
+    {
+      "id": 8,
+      "username": "Eshwar",
+      "email": "eshwarbachu@gmail.com",
+      "phone": "9645326173",
+      "website": "ajio.com",
+      "address": {
+        "street": "elanal street",
+        "suite": "post office road",
+        "city": "warrangal",
+        "zipcode": "500038"
+      },
+      "company": {
+        "name": "wipro"
+      }
+    },
+    {
+      "id": 9,
+      "username": "Saketh",
+      "email": "sakethveera@gmail.com",
+      "phone": "8716983254",
+      "website": "zomato.com",
+      "address": {
+        "street": "ngos colony",
+        "suite": "Madhavadhara",
+        "city": "Visakhapatnam",
+        "zipcode": "530006"
+      },
+      "company": {
+        "name": "Excler"
+      }
+    },
+    {
+      "id": 10,
+      "username": "Surya",
+      "email": "surya123@gmail.com",
+      "phone": "876543219",
+      "website": "zepto.com",
+      "address": {
+        "street": "venus street",
+        "suite": "80 feet road",
+        "city": "Srikakulam",
+        "zipcode": "530042"
+      },
+      "company": {
+        "name": "Excler"
+      }
+    }
+  ]
+}
